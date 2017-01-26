@@ -43,3 +43,16 @@ https://travis-ci.org/
     [Dropwizard Cassandra Bundle](https://www.stuartgunter.org/posts/dropwizard-cassandra-bundle/)
 
     [dropwizard-cassandra](https://github.com/composable-systems/dropwizard-cassandra#dropwizard-cassandra)
+
+* Messaging / Streaming 
+
+    http://kafka.apache.org/
+
+* Api Gateway 
+
+    Netflix Zulu:  https://github.com/Netflix/zuul
+
+* orchestration engine
+
+    https://netflix.github.io/conductor/
+
