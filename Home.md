@@ -3,7 +3,7 @@ Welcome to the thrx-framework wiki!
 Some important links:
 
 * Repository Hosting
-** [MAVEN oss.jfrog.org](https://oss.jfrog.org/webapp)
+* * [MAVEN oss.jfrog.org](https://oss.jfrog.org/webapp)
 ** https://bintray.com/thrxorg
 * CI / Buildserver
 ** https://travis-ci.org/
