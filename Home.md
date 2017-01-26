@@ -56,3 +56,10 @@ https://travis-ci.org/
 
     https://netflix.github.io/conductor/
 
+* Web Frontends 
+
+    dropwizard - dropwizard-views
+
+    https://ratpack.io/
+
+    http://sparkjava.com/
