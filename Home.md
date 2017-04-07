@@ -25,6 +25,11 @@ https://travis-ci.org/
     [Rest Services: swagger-samples](https://github.com/swagger-api/swagger-samples)
 
     [Dropwizard Modules](https://github.com/smoketurner)
+
+* Interesting Lib's
+
+[Project Lombok](https://projectlombok.org)
+
 * Collection Lib's
 
     [PCollections - A Persistent Java Collections Library](http://pcollections.org/)
